@@ -4,11 +4,11 @@ I build AI tools that help people find answers in documents. I’m especially cu
 
 ## What I’m building
 
-### 💬 [University chatbot](https://github.com/jaswanth0011/RAG_CHATBOT_Host)
+### 💬 [University chatbot](https://github.com/jaswanth0011/Assist_IQ-RAG-Chatbot)
 
 **Can a chatbot answer questions using my university’s own information?** I built a chatbot that retrieves relevant university material and uses it to generate an answer. This approach is called retrieval-augmented generation (RAG).
 
-[Explore the app code](https://github.com/jaswanth0011/RAG_CHATBOT_Host) · [View the Python backend](https://github.com/jaswanth0011/RAG_CHATBOT_Host_backend)
+[Explore the app code](https://github.com/jaswanth0011/Assist_IQ-RAG-Chatbot)
 
 ### 📄 [Local PDF summarizer](https://github.com/jaswanth0011/PDF_Summarizer)
 
